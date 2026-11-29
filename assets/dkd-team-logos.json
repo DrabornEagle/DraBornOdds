@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-11-28T16:51:54.818Z",
-  "dkd_teamCount": 819,
-  "dkd_resolvedTeams": 710,
-  "dkd_logoCount": 5850,
+  "dkd_generatedAt": "2026-11-29T01:14:34.104Z",
+  "dkd_teamCount": 820,
+  "dkd_resolvedTeams": 709,
+  "dkd_logoCount": 5857,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5853,6 +5853,13 @@
     "n xamax": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/05c4095ac1f04f96.jpg",
     "vannes oc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/061c7691d641790a.png",
     "sd torina": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ce939a47c25e85ab.png",
-    "scd durango": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cd489c989ca566c7.png"
+    "scd durango": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cd489c989ca566c7.png",
+    "konkola blades": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/de2581354534f2a9.png",
+    "saint-die kellermann": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f3a6aaf9a399bb2a.png",
+    "saint die kellermann": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f3a6aaf9a399bb2a.png",
+    "limonest fc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0bda3f2255e6b3aa.png",
+    "limonest": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0bda3f2255e6b3aa.png",
+    "fc hauts lyonnais": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f622da3ff820210f.png",
+    "hauts lyonnais": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f622da3ff820210f.png"
   }
 }
