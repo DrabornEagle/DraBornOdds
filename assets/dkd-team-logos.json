@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-11-29T13:20:49.600Z",
-  "dkd_teamCount": 818,
-  "dkd_resolvedTeams": 720,
-  "dkd_logoCount": 5865,
+  "dkd_generatedAt": "2026-11-29T22:40:17.055Z",
+  "dkd_teamCount": 820,
+  "dkd_resolvedTeams": 707,
+  "dkd_logoCount": 5866,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5868,6 +5868,7 @@
     "ssd citta di campobasso": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6503b2b3a2611c77.jpg",
     "sochaux-montbeliard u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b026791c111cae69.png",
     "sochaux montbeliard u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b026791c111cae69.png",
-    "andorra cf": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ccf0fb9f7c311ba9.png"
+    "andorra cf": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ccf0fb9f7c311ba9.png",
+    "deportes la serena": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a3547dc3c64504f2.png"
   }
 }
