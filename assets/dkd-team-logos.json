@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-11-29T01:14:34.104Z",
-  "dkd_teamCount": 820,
-  "dkd_resolvedTeams": 709,
-  "dkd_logoCount": 5857,
+  "dkd_generatedAt": "2026-11-29T13:20:49.600Z",
+  "dkd_teamCount": 818,
+  "dkd_resolvedTeams": 720,
+  "dkd_logoCount": 5865,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5860,6 +5860,14 @@
     "limonest fc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0bda3f2255e6b3aa.png",
     "limonest": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0bda3f2255e6b3aa.png",
     "fc hauts lyonnais": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f622da3ff820210f.png",
-    "hauts lyonnais": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f622da3ff820210f.png"
+    "hauts lyonnais": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f622da3ff820210f.png",
+    "venda football academy": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0d20a8296d6f0bfc.png",
+    "pescara calcio": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f9c2976a25bb8f3b.jpg",
+    "ravenna fc 1913": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e9898a6279fc29a5.jpg",
+    "ravenna 1913": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e9898a6279fc29a5.jpg",
+    "ssd citta di campobasso": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6503b2b3a2611c77.jpg",
+    "sochaux-montbeliard u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b026791c111cae69.png",
+    "sochaux montbeliard u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b026791c111cae69.png",
+    "andorra cf": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ccf0fb9f7c311ba9.png"
   }
 }
