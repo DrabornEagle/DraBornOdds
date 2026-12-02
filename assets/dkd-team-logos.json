@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-01T16:00:01.146Z",
-  "dkd_teamCount": 377,
-  "dkd_resolvedTeams": 335,
-  "dkd_logoCount": 5888,
+  "dkd_generatedAt": "2026-12-02T13:50:41.266Z",
+  "dkd_teamCount": 277,
+  "dkd_resolvedTeams": 257,
+  "dkd_logoCount": 5893,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5891,6 +5891,11 @@
     "yunanistan (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cf7e5aa25e46afd7.png",
     "yunanistan k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cf7e5aa25e46afd7.png",
     "siarka tarnobrzeg": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/8b76fc52ff60ea96.png",
-    "benfica b": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a6e58a977cd6b37f.jpg"
+    "benfica b": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a6e58a977cd6b37f.jpg",
+    "fk graficar beograd": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5ee682a7d5d8eebf.png",
+    "graficar beograd": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5ee682a7d5d8eebf.png",
+    "fastav zlin": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b635c5e007adf1d9.jpg",
+    "fc slutsk": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7441241a93757cad.png",
+    "slutsk": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7441241a93757cad.png"
   }
 }
