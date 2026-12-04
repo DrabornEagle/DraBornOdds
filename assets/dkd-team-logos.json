@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-03T18:08:01.182Z",
-  "dkd_teamCount": 62,
-  "dkd_resolvedTeams": 60,
-  "dkd_logoCount": 5895,
+  "dkd_generatedAt": "2026-12-04T10:15:18.526Z",
+  "dkd_teamCount": 819,
+  "dkd_resolvedTeams": 736,
+  "dkd_logoCount": 5907,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5898,6 +5898,18 @@
     "fc slutsk": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7441241a93757cad.png",
     "slutsk": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7441241a93757cad.png",
     "cf gazte berriak": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/dec87bc5e653729e.jpg",
-    "ad san juan pamplona": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c7f82189241a0069.png"
+    "ad san juan pamplona": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c7f82189241a0069.png",
+    "çin (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a00e430616d68987.jpg",
+    "cin k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a00e430616d68987.jpg",
+    "kenya (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/2bb15afa0e0f7967.jpg",
+    "kenya k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/2bb15afa0e0f7967.jpg",
+    "malavi (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cba5b5f6c04343c0.png",
+    "malavi k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cba5b5f6c04343c0.png",
+    "nam dinh fc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c25ae6e3ab86a4a0.png",
+    "nam dinh": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c25ae6e3ab86a4a0.png",
+    "fc marbelli": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/9ecc11eb844f031b.jpg",
+    "marbelli": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/9ecc11eb844f031b.jpg",
+    "tanzanya (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/8242874d88721bbb.jpg",
+    "tanzanya k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/8242874d88721bbb.jpg"
   }
 }
