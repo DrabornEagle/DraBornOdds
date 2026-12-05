@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-04T20:46:39.924Z",
-  "dkd_teamCount": 820,
-  "dkd_resolvedTeams": 736,
-  "dkd_logoCount": 5911,
+  "dkd_generatedAt": "2026-12-05T07:40:14.590Z",
+  "dkd_teamCount": 819,
+  "dkd_resolvedTeams": 742,
+  "dkd_logoCount": 5915,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5914,6 +5914,10 @@
     "uruguay (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6d6a897e7f2b078d.png",
     "uruguay k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6d6a897e7f2b078d.png",
     "binh phuoc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6b06600268166bc8.jpg",
-    "ud san fernando": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/560ecf34e16d690e.png"
+    "ud san fernando": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/560ecf34e16d690e.png",
+    "deportivo alaves c": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5846560f2abd8209.png",
+    "cd derio": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/1c8740463bc03b8c.jpg",
+    "cd san ıgnacio": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6651a8d53e66046e.png",
+    "cd san ignacio": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6651a8d53e66046e.png"
   }
 }
