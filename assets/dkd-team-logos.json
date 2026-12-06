@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-06T13:25:39.807Z",
-  "dkd_teamCount": 818,
-  "dkd_resolvedTeams": 704,
-  "dkd_logoCount": 5934,
+  "dkd_generatedAt": "2026-12-06T22:46:46.626Z",
+  "dkd_teamCount": 736,
+  "dkd_resolvedTeams": 641,
+  "dkd_logoCount": 5935,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5937,6 +5937,7 @@
     "us orleans u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/51a82f9f5c615c93.jpg",
     "ınter milano u23": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ebeb197959a51a71.png",
     "inter milano u23": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ebeb197959a51a71.png",
-    "amiens u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3d2c369d72becfd4.jpg"
+    "amiens u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3d2c369d72becfd4.jpg",
+    "cf esperanca d andorra": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/67eac1f43f396ccb.jpg"
   }
 }
