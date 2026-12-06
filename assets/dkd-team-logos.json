@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-06T01:40:18.822Z",
-  "dkd_teamCount": 820,
-  "dkd_resolvedTeams": 743,
-  "dkd_logoCount": 5929,
+  "dkd_generatedAt": "2026-12-06T13:25:39.807Z",
+  "dkd_teamCount": 818,
+  "dkd_resolvedTeams": 704,
+  "dkd_logoCount": 5934,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5932,6 +5932,11 @@
     "e cottbus": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/bcc26581aed9f135.jpg",
     "kaa gent ıı": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4fe482c02948fac2.jpg",
     "kaa gent ii": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4fe482c02948fac2.jpg",
-    "union rochefortoise": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/d8466437eed7e894.png"
+    "union rochefortoise": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/d8466437eed7e894.png",
+    "uni pretoria": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b46fe365ded42f5a.jpg",
+    "us orleans u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/51a82f9f5c615c93.jpg",
+    "ınter milano u23": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ebeb197959a51a71.png",
+    "inter milano u23": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ebeb197959a51a71.png",
+    "amiens u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3d2c369d72becfd4.jpg"
   }
 }
