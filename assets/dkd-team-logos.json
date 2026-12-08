@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-08T10:53:53.295Z",
-  "dkd_teamCount": 521,
-  "dkd_resolvedTeams": 475,
-  "dkd_logoCount": 5947,
+  "dkd_generatedAt": "2026-12-08T23:30:53.867Z",
+  "dkd_teamCount": 130,
+  "dkd_resolvedTeams": 127,
+  "dkd_logoCount": 5949,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5950,6 +5950,8 @@
     "atletico onubense": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a147ead0d43b57dd.jpg",
     "shb da nang": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/9574b313d66477b6.png",
     "dos hermanas cf 1971": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0b8c97ec86bdbfe5.jpg",
-    "rb linense": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b5fa6a93b9da7e34.jpg"
+    "rb linense": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b5fa6a93b9da7e34.jpg",
+    "ac cesena": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/dc55d83bbedb264a.jpg",
+    "atletico madrid": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ff352d37e2530265.jpg"
   }
 }
