@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-07T21:50:31.283Z",
-  "dkd_teamCount": 180,
-  "dkd_resolvedTeams": 139,
-  "dkd_logoCount": 5943,
+  "dkd_generatedAt": "2026-12-08T10:53:53.295Z",
+  "dkd_teamCount": 521,
+  "dkd_resolvedTeams": 475,
+  "dkd_logoCount": 5947,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5946,6 +5946,10 @@
     "karabag": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a6af5fe62007f870.jpg",
     "foolad khuzestan b fc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5fd5bb1f0b00d0b7.jpg",
     "foolad khuzestan b": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5fd5bb1f0b00d0b7.jpg",
-    "leixoes u23": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0101ef4a8e6b1292.jpg"
+    "leixoes u23": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0101ef4a8e6b1292.jpg",
+    "atletico onubense": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a147ead0d43b57dd.jpg",
+    "shb da nang": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/9574b313d66477b6.png",
+    "dos hermanas cf 1971": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0b8c97ec86bdbfe5.jpg",
+    "rb linense": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b5fa6a93b9da7e34.jpg"
   }
 }
