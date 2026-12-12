@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-11T10:12:49.318Z",
-  "dkd_teamCount": 167,
-  "dkd_resolvedTeams": 150,
-  "dkd_logoCount": 5953,
+  "dkd_generatedAt": "2026-12-12T05:51:41.775Z",
+  "dkd_teamCount": 775,
+  "dkd_resolvedTeams": 711,
+  "dkd_logoCount": 5954,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5956,6 +5956,7 @@
     "gillingham fc reserve": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ce6c22e05230da1c.png",
     "gillingham reserve": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ce6c22e05230da1c.png",
     "san lorenzo almagro (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/51e306ed38c82227.jpg",
-    "san lorenzo almagro k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/51e306ed38c82227.jpg"
+    "san lorenzo almagro k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/51e306ed38c82227.jpg",
+    "wycombe u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3787359248c4978c.jpg"
   }
 }
