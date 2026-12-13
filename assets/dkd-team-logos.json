@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-13T00:04:08.808Z",
-  "dkd_teamCount": 819,
-  "dkd_resolvedTeams": 715,
-  "dkd_logoCount": 5957,
+  "dkd_generatedAt": "2026-12-13T13:23:35.259Z",
+  "dkd_teamCount": 818,
+  "dkd_resolvedTeams": 710,
+  "dkd_logoCount": 5960,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5960,6 +5960,9 @@
     "wycombe u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3787359248c4978c.jpg",
     "olimpik mobiuz": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0985048331cc9bc8.png",
     "hamburger sv (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/97ff94a8169b3ce7.jpg",
-    "hamburger sv k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/97ff94a8169b3ce7.jpg"
+    "hamburger sv k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/97ff94a8169b3ce7.jpg",
+    "jong sparta rotterdam": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/74b81a3349274b28.png",
+    "ıpswich town (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/74e3e9ec08918140.jpg",
+    "ipswich town k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/74e3e9ec08918140.jpg"
   }
 }
