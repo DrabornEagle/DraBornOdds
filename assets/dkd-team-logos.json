@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-16T03:42:46.942Z",
-  "dkd_teamCount": 102,
-  "dkd_resolvedTeams": 96,
-  "dkd_logoCount": 5976,
+  "dkd_generatedAt": "2026-12-16T15:21:54.458Z",
+  "dkd_teamCount": 191,
+  "dkd_resolvedTeams": 163,
+  "dkd_logoCount": 5982,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5979,6 +5979,12 @@
     "felgueiras 1932": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4bfd3f4fd7bfe330.jpg",
     "club brugge u23": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7166975fb7e121d6.jpg",
     "servette fc (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/03d1ceaf47c28e31.jpg",
-    "servette k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/03d1ceaf47c28e31.jpg"
+    "servette k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/03d1ceaf47c28e31.jpg",
+    "athletic bilbao u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/9c8c52a8690856c4.jpg",
+    "cf damm u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/da1a1aad28febaee.jpg",
+    "real valladolid u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c9a89f91dabc7291.jpg",
+    "merida u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/44970bfa16bdc5be.jpg",
+    "sd san jose u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/8cb31ec05508a07c.png",
+    "acf fiorentina u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/909130f34ee3a63b.png"
   }
 }
