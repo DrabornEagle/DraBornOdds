@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-16T15:21:54.458Z",
-  "dkd_teamCount": 191,
-  "dkd_resolvedTeams": 163,
-  "dkd_logoCount": 5982,
+  "dkd_generatedAt": "2026-12-16T23:02:03.348Z",
+  "dkd_teamCount": 89,
+  "dkd_resolvedTeams": 85,
+  "dkd_logoCount": 5984,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5985,6 +5985,8 @@
     "real valladolid u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c9a89f91dabc7291.jpg",
     "merida u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/44970bfa16bdc5be.jpg",
     "sd san jose u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/8cb31ec05508a07c.png",
-    "acf fiorentina u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/909130f34ee3a63b.png"
+    "acf fiorentina u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/909130f34ee3a63b.png",
+    "fk kapaz": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b39bc54d69fe9a13.jpg",
+    "kapaz": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b39bc54d69fe9a13.jpg"
   }
 }
