@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-15T05:01:54.880Z",
-  "dkd_teamCount": 100,
+  "dkd_generatedAt": "2026-12-16T03:42:46.942Z",
+  "dkd_teamCount": 102,
   "dkd_resolvedTeams": 96,
-  "dkd_logoCount": 5973,
+  "dkd_logoCount": 5976,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5976,6 +5976,9 @@
     "racing de santander u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/691232315a69cd4e.png",
     "ofi crete": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/46c9ed837ecfaea2.jpg",
     "fc felgueiras 1932": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4bfd3f4fd7bfe330.jpg",
-    "felgueiras 1932": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4bfd3f4fd7bfe330.jpg"
+    "felgueiras 1932": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4bfd3f4fd7bfe330.jpg",
+    "club brugge u23": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7166975fb7e121d6.jpg",
+    "servette fc (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/03d1ceaf47c28e31.jpg",
+    "servette k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/03d1ceaf47c28e31.jpg"
   }
 }
