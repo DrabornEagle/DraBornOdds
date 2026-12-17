@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-17T05:47:13.847Z",
-  "dkd_teamCount": 291,
-  "dkd_resolvedTeams": 249,
-  "dkd_logoCount": 5988,
+  "dkd_generatedAt": "2026-12-17T15:02:59.572Z",
+  "dkd_teamCount": 215,
+  "dkd_resolvedTeams": 191,
+  "dkd_logoCount": 5991,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5991,6 +5991,9 @@
     "murcia promises cf u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c14a395bb736bc3c.jpg",
     "cd castellon u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/804dc97dec0821e6.jpg",
     "torrent cf u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/d0057f84b80e41c9.jpg",
-    "lecce u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/95aa5759bd1cc0fd.png"
+    "lecce u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/95aa5759bd1cc0fd.png",
+    "cf badalona u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7a9c698c8a3811d8.jpg",
+    "las rozas u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b42e658eed4eaf42.jpg",
+    "ue sant andreu u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a9eff0c6cd90a15d.png"
   }
 }
