@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-17T20:33:02.268Z",
-  "dkd_teamCount": 91,
-  "dkd_resolvedTeams": 87,
-  "dkd_logoCount": 5991,
+  "dkd_generatedAt": "2026-12-18T05:16:13.969Z",
+  "dkd_teamCount": 137,
+  "dkd_resolvedTeams": 126,
+  "dkd_logoCount": 5992,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5994,6 +5994,7 @@
     "lecce u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/95aa5759bd1cc0fd.png",
     "cf badalona u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7a9c698c8a3811d8.jpg",
     "las rozas u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b42e658eed4eaf42.jpg",
-    "ue sant andreu u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a9eff0c6cd90a15d.png"
+    "ue sant andreu u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a9eff0c6cd90a15d.png",
+    "torino u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b167944839a49755.jpg"
   }
 }
