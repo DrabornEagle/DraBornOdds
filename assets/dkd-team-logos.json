@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-18T05:16:13.969Z",
-  "dkd_teamCount": 137,
-  "dkd_resolvedTeams": 126,
-  "dkd_logoCount": 5992,
+  "dkd_generatedAt": "2026-12-18T14:59:11.336Z",
+  "dkd_teamCount": 819,
+  "dkd_resolvedTeams": 748,
+  "dkd_logoCount": 6001,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -5995,6 +5995,15 @@
     "cf badalona u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7a9c698c8a3811d8.jpg",
     "las rozas u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b42e658eed4eaf42.jpg",
     "ue sant andreu u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/a9eff0c6cd90a15d.png",
-    "torino u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b167944839a49755.jpg"
+    "torino u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b167944839a49755.jpg",
+    "hellas verona u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/52be6b238b5bfc37.jpg",
+    "maniema union": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/689377d92179d811.png",
+    "aviron bayonnais fc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b9c502566df81593.png",
+    "aviron bayonnais": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b9c502566df81593.png",
+    "ca pontarlier": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c42254db4b8bd030.png",
+    "avs futebol sad": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6a4e9a21ee471194.jpg",
+    "st etienne": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c56f1714fa0c6afd.png",
+    "co les ulis": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b714167bef7571a6.png",
+    "thaon": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3f2a95a8c353835a.png"
   }
 }
