@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-18T20:30:22.806Z",
-  "dkd_teamCount": 726,
-  "dkd_resolvedTeams": 660,
-  "dkd_logoCount": 6001,
+  "dkd_generatedAt": "2026-12-19T05:05:33.624Z",
+  "dkd_teamCount": 820,
+  "dkd_resolvedTeams": 733,
+  "dkd_logoCount": 6002,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6004,6 +6004,7 @@
     "avs futebol sad": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/6a4e9a21ee471194.jpg",
     "st etienne": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c56f1714fa0c6afd.png",
     "co les ulis": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b714167bef7571a6.png",
-    "thaon": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3f2a95a8c353835a.png"
+    "thaon": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3f2a95a8c353835a.png",
+    "hertha berlin": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/2f1f5d67f3d39b1a.png"
   }
 }
