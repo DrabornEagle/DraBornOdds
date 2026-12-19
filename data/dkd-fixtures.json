@@ -1,0 +1,41 @@
+{
+  "dkd_updatedAt": "2026-12-19T15:49:43.403Z",
+  "dkd_source": "TFF public HTML pageID=198",
+  "dkd_fixtures": [
+    {
+      "dkd_startAt": "2026-12-19T10:30:00.000Z",
+      "dkd_home": "TÜMOSAN KONYASPOR 1",
+      "dkd_away": "0 EYÜPSPOR"
+    },
+    {
+      "dkd_startAt": "2026-12-19T13:00:00.000Z",
+      "dkd_home": "İSTANBUL BAŞAKŞEHİR FK 1",
+      "dkd_away": "1 ERZURUMSPOR FK"
+    },
+    {
+      "dkd_startAt": "2026-12-19T16:00:00.000Z",
+      "dkd_home": "GALATASARAY A.Ş.",
+      "dkd_away": "CORENDON ALANYASPOR"
+    },
+    {
+      "dkd_startAt": "2026-12-20T10:30:00.000Z",
+      "dkd_home": "GENÇLERBİRLİĞİ",
+      "dkd_away": "ARCA ÇORUM FK"
+    },
+    {
+      "dkd_startAt": "2026-12-20T13:00:00.000Z",
+      "dkd_home": "SAMSUNSPOR A.Ş.",
+      "dkd_away": "GAZİANTEP FUTBOL KULÜBÜ A.Ş."
+    },
+    {
+      "dkd_startAt": "2026-12-20T16:00:00.000Z",
+      "dkd_home": "BEŞİKTAŞ A.Ş.",
+      "dkd_away": "ÇAYKUR RİZESPOR A.Ş."
+    },
+    {
+      "dkd_startAt": "2026-12-21T17:00:00.000Z",
+      "dkd_home": "TRABZONSPOR A.Ş.",
+      "dkd_away": "KOCAELİSPOR"
+    }
+  ]
+}
