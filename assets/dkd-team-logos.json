@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-20T04:55:24.600Z",
+  "dkd_generatedAt": "2026-12-20T14:30:17.285Z",
   "dkd_teamCount": 818,
-  "dkd_resolvedTeams": 708,
-  "dkd_logoCount": 6009,
+  "dkd_resolvedTeams": 710,
+  "dkd_logoCount": 6016,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6012,6 +6012,13 @@
     "sccm chabab mohammedia": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/9b405d65ed92bce8.png",
     "cd mirandes b": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/125dbe9056e0532b.jpg",
     "cd cortes navarre": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/753215ee080204f2.jpg",
-    "us yacoub mansour": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/99d955a4ea75f695.jpg"
+    "us yacoub mansour": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/99d955a4ea75f695.jpg",
+    "union sportive musulmane oujda": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0386d509ca27a2d9.png",
+    "ocs de safi": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f13aa3bfc8bf8b3e.jpg",
+    "olympique dcheira": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c596b9a695e27fab.jpg",
+    "tottenham hotspur fc (k)": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/d8347c6c32797df2.jpg",
+    "tottenham hotspur k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/d8347c6c32797df2.jpg",
+    "fc bressuire": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ccf68032efb8c6ce.png",
+    "bressuire": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ccf68032efb8c6ce.png"
   }
 }
