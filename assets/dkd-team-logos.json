@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-20T23:30:56.608Z",
-  "dkd_teamCount": 580,
-  "dkd_resolvedTeams": 472,
-  "dkd_logoCount": 6018,
+  "dkd_generatedAt": "2026-12-21T05:33:01.331Z",
+  "dkd_teamCount": 756,
+  "dkd_resolvedTeams": 615,
+  "dkd_logoCount": 6025,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6021,6 +6021,13 @@
     "fc bressuire": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ccf68032efb8c6ce.png",
     "bressuire": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ccf68032efb8c6ce.png",
     "ud sanse": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/099c8047998787a8.jpg",
-    "sporting at ceuta u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e76a47a170d03edb.jpg"
+    "sporting at ceuta u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e76a47a170d03edb.jpg",
+    "ad huracan u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f1008deef0bf568e.jpg",
+    "atletico zabal u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/69e235623b0946ad.jpg",
+    "racing club zaragoza u19": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0dd014fa03fd2e6a.jpg",
+    "juventus u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/2ac5b9bcf73c5f92.png",
+    "sd ejea": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4d3ea2562e12f0ac.png",
+    "samsunspor a.ş. 1": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e482301f0cca0493.jpg",
+    "samsunspor 1": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e482301f0cca0493.jpg"
   }
 }
