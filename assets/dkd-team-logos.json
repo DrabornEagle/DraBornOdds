@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-21T05:33:01.331Z",
-  "dkd_teamCount": 756,
-  "dkd_resolvedTeams": 615,
-  "dkd_logoCount": 6025,
+  "dkd_generatedAt": "2026-12-21T17:53:23.410Z",
+  "dkd_teamCount": 118,
+  "dkd_resolvedTeams": 95,
+  "dkd_logoCount": 6031,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6028,6 +6028,12 @@
     "juventus u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/2ac5b9bcf73c5f92.png",
     "sd ejea": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4d3ea2562e12f0ac.png",
     "samsunspor a.ş. 1": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e482301f0cca0493.jpg",
-    "samsunspor 1": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e482301f0cca0493.jpg"
+    "samsunspor 1": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e482301f0cca0493.jpg",
+    "wolverhampton u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ba857de720a3d73a.jpg",
+    "chelsea u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/3c7092c039eaff2b.jpg",
+    "f. düsseldorf": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cd4c6aeeff370876.jpg",
+    "f dusseldorf": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cd4c6aeeff370876.jpg",
+    "arsenal sarandi": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/09d6bf6d04d647c1.jpg",
+    "lierse kempenzonen": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/549c6f356113dce3.jpg"
   }
 }
