@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-22T02:07:33.047Z",
-  "dkd_teamCount": 132,
-  "dkd_resolvedTeams": 123,
-  "dkd_logoCount": 6032,
+  "dkd_generatedAt": "2026-12-22T11:30:55.188Z",
+  "dkd_teamCount": 284,
+  "dkd_resolvedTeams": 262,
+  "dkd_logoCount": 6033,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6035,6 +6035,7 @@
     "f dusseldorf": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cd4c6aeeff370876.jpg",
     "arsenal sarandi": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/09d6bf6d04d647c1.jpg",
     "lierse kempenzonen": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/549c6f356113dce3.jpg",
-    "sassuolo u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0a6a7a3e338df25d.jpg"
+    "sassuolo u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0a6a7a3e338df25d.jpg",
+    "esperance tunis": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7a07ad8535363e68.jpg"
   }
 }
