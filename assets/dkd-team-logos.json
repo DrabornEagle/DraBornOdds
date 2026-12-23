@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-23T11:26:51.714Z",
-  "dkd_teamCount": 276,
-  "dkd_resolvedTeams": 254,
-  "dkd_logoCount": 6039,
+  "dkd_generatedAt": "2026-12-23T18:58:10.236Z",
+  "dkd_teamCount": 174,
+  "dkd_resolvedTeams": 164,
+  "dkd_logoCount": 6041,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6042,6 +6042,8 @@
     "partizani tirana": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c6efc2abe6d99326.jpg",
     "wigan athletic u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/845e27c5a6935218.png",
     "esteghlal k.": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5c2a6dc1633ae908.jpg",
-    "esteghlal k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5c2a6dc1633ae908.jpg"
+    "esteghlal k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5c2a6dc1633ae908.jpg",
+    "stoke city u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e923b0c9105cadf4.jpg",
+    "west ham united u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/bc3dda3cd32db77e.jpg"
   }
 }
