@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-22T19:16:34.638Z",
-  "dkd_teamCount": 120,
-  "dkd_resolvedTeams": 116,
-  "dkd_logoCount": 6036,
+  "dkd_generatedAt": "2026-12-23T00:27:17.439Z",
+  "dkd_teamCount": 216,
+  "dkd_resolvedTeams": 203,
+  "dkd_logoCount": 6037,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6039,6 +6039,7 @@
     "esperance tunis": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7a07ad8535363e68.jpg",
     "lugazi municipal fc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b2a82e6d6ba9fe09.jpg",
     "lugazi municipal": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/b2a82e6d6ba9fe09.jpg",
-    "partizani tirana": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c6efc2abe6d99326.jpg"
+    "partizani tirana": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/c6efc2abe6d99326.jpg",
+    "wigan athletic u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/845e27c5a6935218.png"
   }
 }
