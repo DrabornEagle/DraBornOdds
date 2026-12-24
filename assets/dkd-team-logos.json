@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-24T00:18:24.483Z",
-  "dkd_teamCount": 150,
-  "dkd_resolvedTeams": 140,
-  "dkd_logoCount": 6041,
+  "dkd_generatedAt": "2026-12-24T11:27:03.343Z",
+  "dkd_teamCount": 192,
+  "dkd_resolvedTeams": 174,
+  "dkd_logoCount": 6042,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6044,6 +6044,7 @@
     "esteghlal k.": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5c2a6dc1633ae908.jpg",
     "esteghlal k": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/5c2a6dc1633ae908.jpg",
     "stoke city u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e923b0c9105cadf4.jpg",
-    "west ham united u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/bc3dda3cd32db77e.jpg"
+    "west ham united u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/bc3dda3cd32db77e.jpg",
+    "naft gachsaran": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f8ddbaec4ad734a2.jpg"
   }
 }
