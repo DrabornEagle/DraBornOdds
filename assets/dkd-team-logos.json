@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-26T20:06:50.284Z",
+  "dkd_generatedAt": "2026-12-26T23:39:01.321Z",
   "dkd_teamCount": 540,
-  "dkd_resolvedTeams": 514,
-  "dkd_logoCount": 6047,
+  "dkd_resolvedTeams": 515,
+  "dkd_logoCount": 6049,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6050,6 +6050,8 @@
     "al shabbab": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/544a413dd4c16cb2.png",
     "banbury utd": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4f3f1be85b113974.jpg",
     "clyde bank": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/65a3019e76841543.jpg",
-    "dundee utd": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0096602eccc26c32.jpg"
+    "dundee utd": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0096602eccc26c32.jpg",
+    "o.h. leuven": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/fc2f025649ee7abb.png",
+    "o h leuven": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/fc2f025649ee7abb.png"
   }
 }
