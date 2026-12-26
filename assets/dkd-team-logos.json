@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-26T05:48:37.996Z",
-  "dkd_teamCount": 530,
-  "dkd_resolvedTeams": 490,
-  "dkd_logoCount": 6044,
+  "dkd_generatedAt": "2026-12-26T14:53:17.027Z",
+  "dkd_teamCount": 555,
+  "dkd_resolvedTeams": 527,
+  "dkd_logoCount": 6047,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6047,6 +6047,9 @@
     "west ham united u21": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/bc3dda3cd32db77e.jpg",
     "naft gachsaran": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/f8ddbaec4ad734a2.jpg",
     "al-shabbab": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/544a413dd4c16cb2.png",
-    "al shabbab": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/544a413dd4c16cb2.png"
+    "al shabbab": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/544a413dd4c16cb2.png",
+    "banbury utd": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/4f3f1be85b113974.jpg",
+    "clyde bank": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/65a3019e76841543.jpg",
+    "dundee utd": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0096602eccc26c32.jpg"
   }
 }
