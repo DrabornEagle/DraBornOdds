@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2026-12-27T20:39:01.520Z",
-  "dkd_teamCount": 186,
-  "dkd_resolvedTeams": 181,
-  "dkd_logoCount": 6050,
+  "dkd_generatedAt": "2026-12-28T06:19:58.452Z",
+  "dkd_teamCount": 176,
+  "dkd_resolvedTeams": 155,
+  "dkd_logoCount": 6052,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6053,6 +6053,8 @@
     "dundee utd": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0096602eccc26c32.jpg",
     "o.h. leuven": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/fc2f025649ee7abb.png",
     "o h leuven": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/fc2f025649ee7abb.png",
-    "codm meknes": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/79ceb9556b69d2b8.jpg"
+    "codm meknes": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/79ceb9556b69d2b8.jpg",
+    "0 fenerbahçe a.ş.": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/fee95f7acd72476b.png",
+    "0 fenerbahce": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/fee95f7acd72476b.png"
   }
 }
