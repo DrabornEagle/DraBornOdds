@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2027-01-01T01:23:09.797Z",
-  "dkd_teamCount": 76,
-  "dkd_resolvedTeams": 73,
-  "dkd_logoCount": 6067,
+  "dkd_generatedAt": "2027-01-01T12:45:39.815Z",
+  "dkd_teamCount": 604,
+  "dkd_resolvedTeams": 577,
+  "dkd_logoCount": 6075,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6070,6 +6070,14 @@
     "folk invicta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/cbf5008e70f8a45f.jpg",
     "lebanon": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ba811cc44ca80cde.png",
     "ürdün u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/170387c420910a87.jpg",
-    "urdun u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/170387c420910a87.jpg"
+    "urdun u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/170387c420910a87.jpg",
+    "dh van hien": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/28a5f86a9066cfd4.jpg",
+    "bologna u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/dcf8516a0f73113c.png",
+    "empoli fc u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7f4a4ac57a1acee1.png",
+    "empoli u20": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7f4a4ac57a1acee1.png",
+    "coastal union fc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ffe4a0713339ceae.png",
+    "coastal union": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ffe4a0713339ceae.png",
+    "pho hien fc": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0a0d71b414d4228e.png",
+    "pho hien": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0a0d71b414d4228e.png"
   }
 }
