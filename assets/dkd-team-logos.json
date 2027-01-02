@@ -1,8 +1,8 @@
 {
-  "dkd_generatedAt": "2027-01-02T15:18:16.664Z",
-  "dkd_teamCount": 660,
-  "dkd_resolvedTeams": 624,
-  "dkd_logoCount": 6078,
+  "dkd_generatedAt": "2027-01-02T20:43:48.811Z",
+  "dkd_teamCount": 652,
+  "dkd_resolvedTeams": 618,
+  "dkd_logoCount": 6079,
   "dkd_logos": {
     "tanta": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/ad65d9fb49d4b4e4.png",
     "kalamata": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/aecff4e1c5b08b94.png",
@@ -6081,6 +6081,7 @@
     "pho hien": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/0a0d71b414d4228e.png",
     "asc diambars": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/8c634cafe1ed6bea.jpg",
     "ac savoia 1908": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/7548d57f0b3510fe.png",
-    "rodez af": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e84313f414751503.png"
+    "rodez af": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/e84313f414751503.png",
+    "vitoria guimaraes b": "https://raw.githubusercontent.com/DrabornEagle/DraBornOdds/main/assets/dkd-team-logos/233e1bf32bdeffed.jpg"
   }
 }
